@@ -7,12 +7,12 @@
 import itertools
 
 # some of the rockbands are known
-known_pairs = 1*5 + 2*12 + 3*7 + 4*4 + 6*6 + 8*9 + 9*10 + 10*14 + 14*3 + 15*8
+known_pairs = 1*5 + 2*12 + 3*7 + 4*4 + 6*6 + 7*13 + 8*9 + 9*10 + 10*14 + 13*1 + 14*3 + 15*8
 
 # some are not known, and all permutations are possible
 # these are the left over numbers, create all permutations of it:
-gc      = list(itertools.permutations([5,7,11,12,13]))
-picture = list(itertools.permutations([1,2,11,13,15]))
+gc      = list(itertools.permutations([5,11,12]))
+picture = list(itertools.permutations([2,11,15]))
 
 list_of_coordinates = []
 
